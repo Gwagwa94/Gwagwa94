@@ -3,6 +3,7 @@
 **Software Engineer — Full-Stack, Data & 3D Web** (`Polytech Nancy` · IA2R / SIR)  
 Saint-Maur-des-Fossés / Paris, France · Open to hybrid, remote & international roles
 
+- **Portfolio (FR / EN / ES):** [gregoirebaumann.fr](https://gregoirebaumann.fr)
 - **Online CV (FR / EN / ES):** [gwagwa94.github.io/CV](https://gwagwa94.github.io/CV/)
 - **3D Geospatial Demo (CesiumJS):** [flight.gregoirebaumann.fr](https://flight.gregoirebaumann.fr)
 - **LinkedIn:** [linkedin.com/in/gregoire-baumann](https://www.linkedin.com/in/gregoire-baumann/)
